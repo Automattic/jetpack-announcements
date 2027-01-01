@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Prevent PHP errors by limiting direct access to files.
+
 ## [0.2.5] - 2026-12-28
 ### Changed
 - Internal updates.
